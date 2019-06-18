@@ -1,6 +1,6 @@
 **# Day 1**
 
-**# Basic Git commands**
+**# Basic Git commands and Platform Knowledge**
 
 * What are version control softwares ?
 * Why they are used and what are some features ?
